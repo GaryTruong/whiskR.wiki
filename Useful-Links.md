@@ -1,3 +1,7 @@
+Tracey's Isotope paper
+
+http://www.int-res.com/articles/meps2005/305/m305p249.pdf
+
 Other packages using Isotopes:
 
 https://cran.r-project.org/web/packages/IsotopeR/index.html
