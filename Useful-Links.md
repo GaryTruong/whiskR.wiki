@@ -1,3 +1,10 @@
+Creating Packages
+
+https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/
+
+http://r-pkgs.had.co.nz/  # This is Hadley Wickham's guide for writing packages
+
+
 Tracey's Isotope paper
 
 http://www.int-res.com/articles/meps2005/305/m305p249.pdf
